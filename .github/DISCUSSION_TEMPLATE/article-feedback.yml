@@ -1,0 +1,24 @@
+title: '[Feedback] '
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你的反馈 / Thanks for your feedback.
+
+        这个分类用于针对具体页面的回应。
+        This category is for responses to specific pages on the site.
+  - type: textarea
+    id: body
+    attributes:
+      label: Content
+      value: |
+        <!-- Related page / 相关页面 (paste the URL if this is about a specific article): -->
+
+
+        ---
+
+        <!-- Your thoughts / 你的想法: -->
+
+    validations:
+      required: true
